@@ -1,6 +1,6 @@
 Throughout this guide, you'll learn how to install the app using either:
-- docker-compose (Intermediate)
-- Ansible (Easy)
+- [docker-compose](#installing-with-docker-compose) (Intermediate)
+- [Ansible](#installing-with-ansible) (Easy)
 
 This guide does assume you are at least somewhat familiar with Linux systems, and already have everything running for the option you picked to install with.
 
