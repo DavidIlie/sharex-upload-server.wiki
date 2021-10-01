@@ -4,4 +4,4 @@
 
 ## Self Hosting
 
- * [docker-compose](https://github.com/DavidIlie/sharex-upload-server/wiki/Docker-Compose-Install-Guide)
+ * [docker-compose](https://github.com/DavidIlie/sharex-upload-server/wiki/Installation-Guide)
