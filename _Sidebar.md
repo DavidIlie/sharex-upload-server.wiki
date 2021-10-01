@@ -5,7 +5,6 @@
 ## Self Hosting
 -   [Installation Guide](https://github.com/DavidIlie/sharex-upload-server/wiki/Installation-Guide)
     -   [docker-compose](https://github.com/DavidIlie/sharex-upload-server/wiki/Installation-Guide#installing-with-docker-compose)
-    -   [Kubernetes](https://github.com/DavidIlie/sharex-upload-server/wiki/Installation-Guide#installing-with-kubernetes)
     -   [Ansible](https://github.com/DavidIlie/sharex-upload-server/wiki/Installation-Guide#installing-with-ansible)
 -   [Default login credentials](https://github.com/DavidIlie/sharex-upload-server/wiki/Installation-Guide)
 
