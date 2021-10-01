@@ -12,4 +12,4 @@
 ## FAQ
 
 -   [Stuck on loading](https://github.com/DavidIlie/sharex-upload-server/wiki/FAQ#stuck-on-loading)
--   ["Well this is awkward" error](https://github.com/DavidIlie/sharex-upload-server/wiki/FAQ#stuck-on-loading)
+-   ["Well this is awkward" error](https://github.com/DavidIlie/sharex-upload-server/wiki/FAQ#well-this-is-awkward-error)
