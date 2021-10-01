@@ -1,4 +1,4 @@
-# sharex-upload-server
+# ShareX Upload Server
 
 ShareX Upload Server is an app made to support sharing images, files and text snippets using [ShareX](https://getsharex.com/) or from the website directly, built using [NextJS](https://nextjs.org), [TailwindCSS](https://tailwindcss.com), and [Express.js](https://expressjs.com) for the backend.
 
