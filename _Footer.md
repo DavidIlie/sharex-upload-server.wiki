@@ -1,1 +1,1 @@
-> **Warning**: This project is still a work-in-progress (you can see the TODOs below). Because of this, I am not responsible for any damages that are caused to your infastructure/system. You can report bugs [here](https://github.com/davidilie/sharex-upload-server/issues).
+**Warning**: This project is still a work-in-progress (you can see the TODOs below). Because of this, I am not responsible for any damages that are caused to your infastructure/system. You can report bugs [here](https://github.com/davidilie/sharex-upload-server/issues).
