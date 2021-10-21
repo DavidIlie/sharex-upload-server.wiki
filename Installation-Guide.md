@@ -84,10 +84,6 @@ Don't let this worry you, if you don't understand, move on and come back to this
 sudo apt-get install -y ansible
 ```
 
-```bash
-pip3 install ansible
-```
-
 It's good to restart your SSH connection now so that `ansible` and `ansible-galaxy` will be available.
 
 ## Downloading the repository and navigating to the correct folder
