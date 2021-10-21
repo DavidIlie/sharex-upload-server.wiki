@@ -146,6 +146,8 @@ access_token_secret: "iansdibasdibasdibasidu"
 upload_dir: "~/uploads"
 ```
 
+If you have another disk where you would like to store your uploaded files (such as an HDD, mounted network share, etc). You can modify the `upload_dir` path to point to your location where you would like to store your data.
+
 ## Running the playbook
 
 This is (**in my opinion**), the most satisfying part of this process as you see everything installing automatically. In order to witness such experience, run this command:
