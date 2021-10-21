@@ -65,7 +65,7 @@ The entire app should now be setup!
 
 # Installing with Ansible
 
-We're going to be using Ansible, a basic automation tool which installs everything we do the [docker-compose](#installing-with-docker-compose) automatically.
+We're going to be using Ansible, a basic automation tool which installs everything we do the [docker-compose](#installing-with-docker-compose) option automatically.
 
 ## Prerequisites
 * You need to have ports `80`, `4000`, `5000`, `27017` available for the different services to use them
@@ -79,8 +79,11 @@ Don't let this worry you, if you don't understand, move on and come back to this
 sudo apt-get install -y python3-pip
 ```
 
-1. Clone this repository: `git clone https://github.com/davidilie/sharex-upload-server.git`, then enter the repository directory: `cd sharex-upload-server.`.
-2. Install requirements: `ansible-galaxy collection install -r requirements.yml` (if you see `ansible-galaxy: command not found`, restart your SSH session or reboot the server and try again)
+```bash
+pip3 install ansible
+```
+
+It's good to restart your SSH connection now.
 
 ## Downloading the repository and navigating to the correct folder
 
@@ -93,6 +96,8 @@ With that done you need to navigate to the docker-compose deployment category.
 ```bash
 cd deployment/ansible
 ```
+
+Install requirements: `ansible-galaxy collection install -r requirements.yml` (if you see `ansible-galaxy: command not found`, restart your SSH session or reboot the server and try again)
 
 ## Configuring the ansible playbook
 
