@@ -112,7 +112,7 @@ cp example.config.yml config.yml
 cp example.inventory.ini inventory.ini
 ```
 
-Let's first modify the `inventory.yml` file to point to the IP address of your server, or enable the second flag if you're installing on the same machine your running ansible:
+Let's first modify the `inventory.yml` file to point to the IP address of your server, or enable the second flag if you're installing on the same machine you're running ansible:
 
 ```ini
 # make sure to change the ansible_user flag to your own username
