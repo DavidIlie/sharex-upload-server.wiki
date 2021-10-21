@@ -81,7 +81,7 @@ Don't let this worry you, if you don't understand, move on and come back to this
 ## Installing ansible
 
 ```bash
-sudo apt-get install -y python3-pip
+sudo apt-get install -y ansible
 ```
 
 ```bash
